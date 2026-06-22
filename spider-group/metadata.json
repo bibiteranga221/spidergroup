@@ -1,0 +1,6 @@
+{
+  "name": "SPIDER Group",
+  "description": "Solutions technologiques intégrées de sécurité, équipements bancaires et systèmes d'entreprise en Afrique de l'Ouest.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
